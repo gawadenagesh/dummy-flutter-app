@@ -1,0 +1,191 @@
+{
+  "@@locale": "en",
+
+  "tasksTitle": "Tasks (SQLite)",
+  "policyFormTooltip": "Insurance Policy Form",
+  "designFormTooltip": "Policy Design / Quotation",
+  "languageMenuTooltip": "Change language",
+  "newTaskLabel": "New task",
+  "addButton": "Add",
+  "noTasksMessage": "No tasks yet. Add one above.",
+
+  "companyName": "Dummy Insurance Co.",
+  "portalSubtitle": "Policy Enrollment Portal",
+  "footerContact": "Dummy Insurance Co. · 123 Demo Street, Sample City · support@dummyinsurance.example · +1 (555) 010-0000",
+  "footerDisclaimer": "© {year} Dummy Insurance Co. — For demo purposes only. Not a real insurer.",
+  "@footerDisclaimer": {
+    "placeholders": {
+      "year": { "type": "int" }
+    }
+  },
+
+  "voiceIdleStatus": "Tap the mic and describe the policy holder and insured person.",
+  "voiceRecordingStatus": "Recording… tap again to stop.",
+  "voiceRecordedStatus": "Recording captured. Play it back, then transcribe or re-record.",
+  "voiceTranscribingStatus": "Transcribing audio…",
+  "voiceTranscribedStatus": "Transcript ready. Review and edit it below, then fill the form.",
+  "voiceExtractingStatus": "Extracting form fields…",
+  "voiceDoneStatus": "Fields updated from voice input. Please review them below.",
+  "voiceErrorFallback": "Something went wrong.",
+  "recordedAudioLabel": "Recorded audio",
+  "reRecordButton": "Re-record",
+  "transcribeButton": "Transcribe",
+  "transcriptFieldLabel": "Transcript",
+  "reviewTranscriptHint": "Review and edit the transcript, then fill the form.",
+  "extractFieldsButton": "Fill Form",
+  "emptyTranscriptSnackbar": "The transcript is empty. Add some text before filling the form.",
+  "voiceFilledSnackbar": "Form filled from voice input. Please review before saving.",
+  "startRecordingError": "Could not start recording: {error}",
+  "@startRecordingError": {
+    "placeholders": {
+      "error": { "type": "String" }
+    }
+  },
+  "stopRecordingError": "Could not stop recording: {error}",
+  "@stopRecordingError": {
+    "placeholders": {
+      "error": { "type": "String" }
+    }
+  },
+
+  "policyHolderSectionTitle": "Policy Holder Details",
+  "insuredPersonSectionTitle": "Insured Person Details",
+  "policyNumberLabel": "Policy Number",
+  "fullNameLabel": "Full Name",
+  "emailLabel": "Email",
+  "phoneNumberLabel": "Phone Number",
+  "addressLabel": "Address",
+  "dateOfBirthLabel": "Date of Birth (YYYY-MM-DD)",
+  "relationshipLabel": "Relationship to Policy Holder",
+  "genderLabel": "Gender",
+  "saveButton": "Save Policy Details",
+  "policySavedSnackbar": "Policy details saved.",
+  "savedRecordsSectionTitle": "Saved Records",
+  "recordTitle": "{name} — Policy #{number}",
+  "@recordTitle": {
+    "placeholders": {
+      "name": { "type": "String" },
+      "number": { "type": "String" }
+    }
+  },
+  "insuredSubtitle": "Insured: {name} ({relationship})",
+  "@insuredSubtitle": {
+    "placeholders": {
+      "name": { "type": "String" },
+      "relationship": { "type": "String" }
+    }
+  },
+
+  "requiredValidation": "Required",
+  "invalidEmailValidation": "Enter a valid email",
+
+  "relationshipSelf": "Self",
+  "relationshipSpouse": "Spouse",
+  "relationshipChild": "Child",
+  "relationshipParent": "Parent",
+  "relationshipOther": "Other",
+
+  "genderMale": "Male",
+  "genderFemale": "Female",
+  "genderOther": "Other",
+
+  "designPortalSubtitle": "Proposal Plan Designer",
+  "designPageInstructions": "You can design multiple proposal plans for one insured person. Each plan supports up to 5 products.",
+  "proposalPlan1Tab": "Proposal Plan 1",
+  "addPlanButton": "+ Add Plan",
+  "addPlanUnsupportedSnackbar": "Multiple proposal plans aren't supported in this demo yet.",
+
+  "policyholderSectionTitle": "Policyholder",
+  "furiganaLabel": "Furigana",
+  "individualOption": "Individual",
+  "corporateOption": "Corporate",
+  "employerLabel": "Employer",
+  "copyToInsuredButton": "Copy to insured person",
+
+  "occupationCodeLabel": "Occupation Code",
+  "searchButton": "Search",
+  "occupationCodeSearchUnavailable": "Occupation code lookup isn't available in this demo.",
+  "ageLabel": "Age",
+  "ageValue": "{age} yrs",
+  "@ageValue": {
+    "placeholders": {
+      "age": { "type": "int" }
+    }
+  },
+  "ageUnknown": "—",
+
+  "productsSectionTitle": "Products",
+  "addProductButton": "+ Add Product",
+  "maxProductsSnackbar": "A plan supports up to 5 products.",
+  "removeMainContractSnackbar": "The main contract row can't be removed.",
+  "productCategoryLabel": "Category",
+  "categoryMainContract": "Main Contract",
+  "categoryRider": "Rider",
+  "productNameLabel": "Product Name",
+  "productTypeLabel": "Type",
+  "insurancePeriodLabel": "Insurance Period",
+  "paymentPeriodLabel": "Payment Period",
+  "insuredAmountLabel": "Insured Amount",
+  "premiumLabel": "Premium",
+  "removeProductTooltip": "Remove product",
+
+  "contractDetailsSectionTitle": "Contract Details",
+  "contractDateLabel": "Contract Scheduled Date",
+  "contractAgeLabel": "Contract Age",
+
+  "optionsSectionTitle": "Riders & Payment Options",
+  "businessInsuranceRiderLabel": "Business Insurance Rider",
+  "annuityRiderLabel": "Annuity Payment Rider",
+  "annuityRiderNone": "None",
+  "cciHandlingLabel": "CCI Handling",
+  "paymentMethodLabel": "Payment Method",
+  "paymentMethodBankTransfer": "Bank Transfer",
+  "paymentMethodCreditCard": "Credit Card",
+  "paymentMethodPayroll": "Payroll Deduction",
+  "prepaymentMethodLabel": "Prepayment Method",
+  "prepaymentMethodAnnual": "Annual",
+  "prepaymentMethodSemiAnnual": "Semi-Annual",
+
+  "existingContractCheckTitle": "Existing Contract Check",
+  "existingContractCheckButton": "Check Existing Contract",
+  "existingContractNotRun": "Not yet run",
+  "existingContractResult": "{count} match(es) found (demo check)",
+  "@existingContractResult": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+
+  "calculatePremiumButton": "Calculate Premium",
+  "calculatePremiumNote": "Demo rates — not an actual quote.",
+  "calculatePremiumSnackbar": "Premiums recalculated using demo rates.",
+  "printDesignButton": "Print Design Document",
+  "printUnavailableSnackbar": "Design document printing isn't available in this demo.",
+  "nextButton": "Next",
+  "nextUnavailableSnackbar": "The application flow isn't implemented in this demo.",
+  "saveDesignButton": "Save Design",
+  "designSavedSnackbar": "Design saved.",
+
+  "totalPremiumLabel": "Total Premium",
+  "productCountLabel": "{count} product(s)",
+  "@productCountLabel": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "savedDesignsSectionTitle": "Saved Designs",
+  "designRecordTitle": "{name} — {count} product(s)",
+  "@designRecordTitle": {
+    "placeholders": {
+      "name": { "type": "String" },
+      "count": { "type": "int" }
+    }
+  },
+  "designRecordSubtitle": "Insured: {name} · Total Premium: {amount}",
+  "@designRecordSubtitle": {
+    "placeholders": {
+      "name": { "type": "String" },
+      "amount": { "type": "String" }
+    }
+  }
+}
